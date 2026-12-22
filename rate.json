@@ -1,8 +1,8 @@
 {
   "currency": "EUR",
   "source": "BCV",
-  "rate": 1011.4472,
-  "date": "2026-12-21",
-  "fetchedAt": "2026-12-21T21:40:02.754Z",
+  "rate": 1015.2072,
+  "date": "2026-12-22",
+  "fetchedAt": "2026-12-22T19:54:39.626Z",
   "via": "ve.dolarapi.com"
 }
